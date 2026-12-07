@@ -1,3 +1,9 @@
 *.lib
 *.pdb
 *.log
+
+graft/
+
+# binarios gerados pelo build.ps1 (vao nas releases, nao no repositorio)
+bin/d3d12.dll
+bin/TheFixOfUs.exe
